@@ -1,0 +1,164 @@
+{
+  "tip_clip_database_incomplete": {
+    "message": "Documento guardado, pero no se pudo confirmar su incorporación a la base de datos. Revise este documento y añádalo manualmente si es necesario para evitar capturas duplicadas"
+  },
+  "extension_name": {
+    "message": "SiYuan"
+  },
+  "extension_description": {
+    "message": "Guarda la página web en SiYuan con un solo clic"
+  },
+  "copy_to_siyuan": {
+    "message": "Copiar a SiYuan"
+  },
+  "show_tip": {
+    "message": "Mostrar consejo"
+  },
+  "siyuan_url": {
+    "message": "URL de SiYuan"
+  },
+  "api_token": {
+    "message": "Token API"
+  },
+  "save_path": {
+    "message": "Ruta de guardado"
+  },
+  "save_path_placeholder": {
+    "message": "Ingrese una palabra clave para buscar la ruta de guardado"
+  },
+  "use_template_path": {
+    "message": "Usar plantilla de ruta"
+  },
+  "use_search_path": {
+    "message": "Usar búsqueda de ruta"
+  },
+  "notebook_label": {
+    "message": "Cuaderno"
+  },
+  "notebook_placeholder": {
+    "message": "Selecciona un cuaderno"
+  },
+  "save_path_template": {
+    "message": "Plantilla de ruta"
+  },
+  "save_path_template_help": {
+    "message": "Ejemplo: /Recortes/{{now | date \"2006/01\"}}"
+  },
+  "save_path_preview": {
+    "message": "Vista previa de la ubicación"
+  },
+  "save_path_preview_title": {
+    "message": "Título del artículo"
+  },
+  "tags": {
+    "message": "Etiquetas"
+  },
+  "tags_placeholder": {
+    "message": "Usa comas para separar múltiples etiquetas"
+  },
+  "assets": {
+    "message": "Descargar recursos"
+  },
+  "exp": {
+    "message": "Mostrar características experimentales"
+  },
+  "exp_tips": {
+    "message": "*: Las características experimentales pueden ser inestables. Si hay un problema con el recorte, intenta cambiarlo."
+  },
+  "exp_span": {
+    "message": "Detectar saltos de línea en span*"
+  },
+  "exp_bold": {
+    "message": "Detectar estilo negrita*"
+  },
+  "exp_italic": {
+    "message": "Detectar estilo cursiva*"
+  },
+  "exp_underline": {
+    "message": "Detectar estilo subrayado*"
+  },
+  "exp_remove_img_link": {
+    "message": "Eliminar enlace de imagen*"
+  },
+  "exp_list_doc_tree": {
+    "message": "Después de recortar una página web, mostrar árbol de documentos*"
+  },
+  "exp_open_after_clip": {
+    "message": "Después de recortar una página web, abrir documento*"
+  },
+  "exp_svg_to_img": {
+    "message": "Detectar SVG incrustado en HTML*"
+  },
+  "language": {
+    "message": "Idioma de la interfaz"
+  },
+  "send": {
+    "message": "Enviar a SiYuan"
+  },
+  "command_copy_to_siyuan": {
+    "message": "Copiar el texto seleccionado a SiYuan"
+  },
+  "command_send_to_siyuan": {
+    "message": "Recortar la página completa a SiYuan"
+  },
+  "tip_first_time": {
+    "message": "Después de instalar la extensión SiYuan por primera vez, actualice la página antes de usarla"
+  },
+  "tip_clipping": {
+    "message": "Recortando, por favor espere..."
+  },
+  "tip_clip_img": {
+    "message": "Recortando imagen"
+  },
+  "tip_clip_ok": {
+    "message": "Recorte exitoso"
+  },
+  "tip_token_miss": {
+    "message": "Configure el token API antes de recortar el contenido"
+  },
+  "tip_token_invalid": {
+    "message": "Token API inválido"
+  },
+  "tip_save_path_miss": {
+    "message": "Seleccione la ruta de guardado antes de recortar el contenido"
+  },
+  "tip_siyuan_kernel_unavailable": {
+    "message": "Inicie SiYuan y asegúrese de que haya conectividad de red antes de intentar nuevamente"
+  },
+  "tip_no_selection": {
+    "message": "No hay texto seleccionado, por favor selecciona el contenido que deseas copiar"
+  },
+  "tip_readability_failed": {
+    "message": "No se pudo extraer el contenido del artículo de esta página"
+  },
+  "template_config": {
+    "message": "Configuración de plantilla de recorte"
+  },
+  "template_save": {
+    "message": "Guardar"
+  },
+  "template_cancel": {
+    "message": "Cancelar"
+  },
+  "template_help": {
+    "message": "Variables disponibles:<br>${title} - Título de la página<br>${url} - URL de la página<br>${siteName} - Nombre del sitio<br>${date} - Fecha actual (yyyy-MM-dd)<br>${time} - Hora actual (HH:mm)<br>${tags} - Etiquetas<br>${excerpt} - Extracto de la página<br>${content} - Contenido de la página"
+  },
+  "template_restore_default": {
+    "message": "Restaurar por defecto"
+  },
+  "database_label": {
+    "message": "Agregar a la base de datos"
+  },
+  "database_template_label": {
+    "message": "Plantilla de elemento de base de datos"
+  },
+  "database_search_placeholder": {
+    "message": "Ingrese una palabra clave para buscar en la base de datos"
+  },
+  "save_path_none": {
+    "message": "Ninguno"
+  },
+  "database_none": {
+    "message": "Ninguno"
+  }
+}

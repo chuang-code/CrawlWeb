@@ -1,0 +1,164 @@
+{
+  "tip_clip_database_incomplete": {
+    "message": "Dokument zapisano, ale nie udało się potwierdzić dodania go do bazy danych. Sprawdź ten dokument i w razie potrzeby dodaj go ręcznie, aby uniknąć duplikatów"
+  },
+  "extension_name": {
+    "message": "SiYuan"
+  },
+  "extension_description": {
+    "message": "Zapisz stronę internetową w SiYuan jednym kliknięciem"
+  },
+  "copy_to_siyuan": {
+    "message": "Skopiuj do SiYuan"
+  },
+  "show_tip": {
+    "message": "Pokaż wskazówki"
+  },
+  "siyuan_url": {
+    "message": "URL SiYuan"
+  },
+  "api_token": {
+    "message": "Token API"
+  },
+  "save_path": {
+    "message": "Ścieżka zapisu"
+  },
+  "save_path_placeholder": {
+    "message": "Wpisz słowo kluczowe, aby wyszukać ścieżkę zapisu"
+  },
+  "use_template_path": {
+    "message": "Użyj szablonu ścieżki"
+  },
+  "use_search_path": {
+    "message": "Użyj wyszukiwania ścieżki"
+  },
+  "notebook_label": {
+    "message": "Notatnik"
+  },
+  "notebook_placeholder": {
+    "message": "Wybierz notatnik"
+  },
+  "save_path_template": {
+    "message": "Szablon ścieżki"
+  },
+  "save_path_template_help": {
+    "message": "Przykład: /Wycinki/{{now | date \"2006/01\"}}"
+  },
+  "save_path_preview": {
+    "message": "Podgląd miejsca zapisu"
+  },
+  "save_path_preview_title": {
+    "message": "Tytuł artykułu"
+  },
+  "tags": {
+    "message": "Tagi"
+  },
+  "tags_placeholder": {
+    "message": "Użyj przecinków, aby oddzielić tagi"
+  },
+  "assets": {
+    "message": "Pobierz zasoby"
+  },
+  "exp": {
+    "message": "Pokaż funkcje eksperymentalne"
+  },
+  "exp_tips": {
+    "message": "*: Funkcje eksperymentalne mogą być niestabilne. Jeśli napotkasz problem z clippingiem, spróbuj je przełączyć."
+  },
+  "exp_span": {
+    "message": "Wykryj łamanie linii w span*"
+  },
+  "exp_bold": {
+    "message": "Wykryj styl pogrubiony*"
+  },
+  "exp_italic": {
+    "message": "Wykryj styl kursywy*"
+  },
+  "exp_underline": {
+    "message": "Wykryj styl podkreślony*"
+  },
+  "exp_remove_img_link": {
+    "message": "Usuń link do obrazu*"
+  },
+  "exp_list_doc_tree": {
+    "message": "Po wycinaniu strony internetowej wyświetl drzewo dokumentu*"
+  },
+  "exp_open_after_clip": {
+    "message": "Po wycinaniu strony internetowej otwórz dokument*"
+  },
+  "exp_svg_to_img": {
+    "message": "Wykryj SVG osadzone w HTML*"
+  },
+  "language": {
+    "message": "Język interfejsu"
+  },
+  "send": {
+    "message": "Wyślij do SiYuan"
+  },
+  "command_copy_to_siyuan": {
+    "message": "Skopiuj zaznaczony tekst do SiYuan"
+  },
+  "command_send_to_siyuan": {
+    "message": "Wytnij całą stronę do SiYuan"
+  },
+  "tip_first_time": {
+    "message": "Po zainstalowaniu rozszerzenia SiYuan po raz pierwszy, odśwież stronę przed użyciem"
+  },
+  "tip_clipping": {
+    "message": "Trwa clipping, proszę czekać..."
+  },
+  "tip_clip_img": {
+    "message": "Clipping obrazów"
+  },
+  "tip_clip_ok": {
+    "message": "Clipping zakończony sukcesem"
+  },
+  "tip_token_miss": {
+    "message": "Skonfiguruj token API przed rozpoczęciem clippingu"
+  },
+  "tip_token_invalid": {
+    "message": "Nieprawidłowy token API"
+  },
+  "tip_save_path_miss": {
+    "message": "Wybierz ścieżkę zapisu przed rozpoczęciem clippingu"
+  },
+  "tip_siyuan_kernel_unavailable": {
+    "message": "Uruchom SiYuan i upewnij się, że połączenie z siecią jest aktywne przed ponowną próbą"
+  },
+  "tip_no_selection": {
+    "message": "Nie zaznaczono tekstu, zaznacz proszę zawartość, którą chcesz skopiować"
+  },
+  "tip_readability_failed": {
+    "message": "Nie udało się wyodrębnić treści artykułu z tej strony"
+  },
+  "template_config": {
+    "message": "Konfiguracja szablonu"
+  },
+  "template_save": {
+    "message": "Zapisz"
+  },
+  "template_cancel": {
+    "message": "Anuluj"
+  },
+  "template_help": {
+    "message": "Zmienne dostępne:<br>${title} - Tytuł strony<br>${url} - URL strony<br>${siteName} - Nazwa witryny<br>${date} - Bieżąca data (yyyy-MM-dd)<br>${time} - Bieżący czas (HH:mm)<br>${tags} - Tagi<br>${excerpt} - Fragment strony<br>${content} - Zawartość strony"
+  },
+  "template_restore_default": {
+    "message": "Przywróć domyślne"
+  },
+  "database_label": {
+    "message": "Dodaj do bazy danych"
+  },
+  "database_template_label": {
+    "message": "Szablon elementu bazy danych"
+  },
+  "database_search_placeholder": {
+    "message": "Wpisz słowo kluczowe, aby wyszukać w bazie danych"
+  },
+  "save_path_none": {
+    "message": "Brak"
+  },
+  "database_none": {
+    "message": "Brak"
+  }
+}

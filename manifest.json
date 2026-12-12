@@ -1,0 +1,83 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "91",
+  "homepage_url": "https://github.com/siyuan-note/siyuan-chrome",
+  "default_locale": "en",
+  "action": {
+    "default_title": "SiYuan",
+    "default_popup": "options.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "run_at": "document_start",
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "lib/siyuan-storage-defaults.js",
+        "lib/siyuan-i18n.js",
+        "lib/siyuan-picture-images.js",
+        "lib/siyuan-clip-history.js",
+        "content.js",
+        "lib/Readability.js"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "contextMenus",
+    "storage",
+    "commands"
+  ],
+  "commands": {
+    "copy-to-siyuan": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+C",
+        "mac": "Command+Shift+C"
+      },
+      "description": "__MSG_command_copy_to_siyuan__"
+    },
+    "send-to-siyuan": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "Command+Shift+S"
+      },
+      "description": "__MSG_command_send_to_siyuan__"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "lib/mathjax.js",
+        "_locales/*/messages.json"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "siyuan-extension@ld246.com"
+    }
+  },
+  "name": "__MSG_extension_name__",
+  "options_page": "settings.html",
+  "description": "__MSG_extension_description__",
+  "version": "1.15.20"
+}

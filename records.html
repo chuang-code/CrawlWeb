@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clip records</title>
+    <link rel="stylesheet" href="popup.css">
+    <link rel="stylesheet" href="records.css">
+</head>
+<body class="records-page">
+    <main class="records">
+        <header class="records__header">
+            <div>
+                <h1 class="records__title" id="recordsTitle"></h1>
+                <p class="records__subtitle" id="recordsSubtitle"></p>
+            </div>
+            <div class="records__actions">
+                <button type="button" class="records__btn u-focus-ring" id="settingsOpen"></button>
+                <button type="button" class="u-btn u-btn--primary u-focus-ring" id="syncRecords"></button>
+                <button type="button" class="records__btn records__btn--danger u-focus-ring" id="clearAllRecords"></button>
+            </div>
+        </header>
+
+        <div class="records__notice" id="recordsNotice" role="status" aria-live="polite" hidden></div>
+        <div class="records__counts u-text-caption" id="recordsCounts"></div>
+
+        <div class="records__toolbar">
+            <input class="records__search u-surface u-focus-ring" id="recordsSearch" type="search">
+            <div class="records__filters" id="recordsFilters">
+                <button type="button" class="records__filter u-focus-ring" data-filter="all"></button>
+                <button type="button" class="records__filter u-focus-ring" data-filter="ok"></button>
+                <button type="button" class="records__filter u-focus-ring" data-filter="missing"></button>
+                <button type="button" class="records__filter u-focus-ring" data-filter="unknown"></button>
+            </div>
+            <button type="button" class="records__btn records__btn--danger u-focus-ring" id="clearMissingRecords"></button>
+        </div>
+
+        <div class="records__list" id="recordsList"></div>
+        <div class="records__pager" id="recordsPager" hidden>
+            <button type="button" class="records__btn u-focus-ring" id="recordsPrev"></button>
+            <span class="u-text-caption" id="recordsPage"></span>
+            <button type="button" class="records__btn u-focus-ring" id="recordsNext"></button>
+        </div>
+    </main>
+
+    <script src="lib/siyuan-storage-defaults.js"></script>
+    <script src="lib/siyuan-api.js"></script>
+    <script src="lib/siyuan-clip-history.js"></script>
+    <script src="lib/siyuan-i18n.js"></script>
+    <script src="records.js"></script>
+</body>
+</html>

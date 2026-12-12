@@ -1,0 +1,11 @@
+{
+  "name": "siyuan-chrome",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build-dist.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}

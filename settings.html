@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Extension settings</title>
+    <link rel="stylesheet" href="popup.css">
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body class="settings-page">
+    <main class="settings">
+        <header class="settings__header">
+            <div>
+                <h1 class="settings__title" id="settingsTitle">Extension settings</h1>
+                <p class="settings__subtitle" id="settingsSubtitle"></p>
+            </div>
+            <button type="button" class="u-btn u-btn--primary u-focus-ring" id="settingsOpenRecords"></button>
+        </header>
+        <div id="settingsRoot" class="settings__root"></div>
+    </main>
+
+    <script src="lib/siyuan-storage-defaults.js"></script>
+    <script src="lib/siyuan-api.js"></script>
+    <script src="lib/siyuan-i18n.js"></script>
+    <script src="settings.js"></script>
+</body>
+</html>

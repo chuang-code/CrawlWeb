@@ -1,0 +1,164 @@
+{
+  "tip_clip_database_incomplete": {
+    "message": "文件已儲存，但無法確認是否已加入資料庫。請檢查此文件，必要時手動加入資料庫，避免重複剪藏"
+  },
+  "extension_name": {
+    "message": "思源(SiYuan)"
+  },
+  "extension_description": {
+    "message": "將網頁一鍵剪藏到思源筆記中"
+  },
+  "copy_to_siyuan": {
+    "message": "複製到思源(SiYuan)"
+  },
+  "show_tip": {
+    "message": "顯示提示"
+  },
+  "siyuan_url": {
+    "message": "思源(SiYuan) URL"
+  },
+  "api_token": {
+    "message": "API令牌(API token)"
+  },
+  "save_path": {
+    "message": "儲存路徑"
+  },
+  "save_path_placeholder": {
+    "message": "輸入關鍵字搜尋儲存路徑"
+  },
+  "use_template_path": {
+    "message": "使用範本路徑"
+  },
+  "use_search_path": {
+    "message": "使用搜尋路徑"
+  },
+  "notebook_label": {
+    "message": "筆記本"
+  },
+  "notebook_placeholder": {
+    "message": "請選擇筆記本"
+  },
+  "save_path_template": {
+    "message": "範本路徑"
+  },
+  "save_path_template_help": {
+    "message": "例如：/剪藏/{{now | date \"2006/01\"}}"
+  },
+  "save_path_preview": {
+    "message": "儲存位置預覽"
+  },
+  "save_path_preview_title": {
+    "message": "文章標題"
+  },
+  "tags": {
+    "message": "標籤"
+  },
+  "tags_placeholder": {
+    "message": "使用逗號分隔多個標籤"
+  },
+  "assets": {
+    "message": "下載資源"
+  },
+  "exp": {
+    "message": "顯示實驗性特性"
+  },
+  "exp_tips": {
+    "message": "*: 實驗性特性可能不穩定。如果剪藏遇到問題，可以考慮切換對應的開關看看能否解決。"
+  },
+  "exp_span": {
+    "message": "識別span節點的換行樣式*"
+  },
+  "exp_bold": {
+    "message": "識別粗體樣式*"
+  },
+  "exp_italic": {
+    "message": "識別斜體樣式*"
+  },
+  "exp_underline": {
+    "message": "識別下劃線樣式*"
+  },
+  "exp_remove_img_link": {
+    "message": "移除圖片鏈接*"
+  },
+  "exp_list_doc_tree": {
+    "message": "網頁剪藏後，顯示文件樹*"
+  },
+  "exp_open_after_clip": {
+    "message": "網頁剪藏後，打開文件*"
+  },
+  "exp_svg_to_img": {
+    "message": "識別 HTML 中嵌入的 SVG*"
+  },
+  "language": {
+    "message": "介面語言"
+  },
+  "send": {
+    "message": "發送到思源(SiYuan)"
+  },
+  "command_copy_to_siyuan": {
+    "message": "複製選取文字到思源(SiYuan)"
+  },
+  "command_send_to_siyuan": {
+    "message": "剪藏整個頁面到思源(SiYuan)"
+  },
+  "tip_first_time": {
+    "message": "首次安裝思源擴展後，請刷新頁面後再使用"
+  },
+  "tip_clipping": {
+    "message": "剪藏中，請稍等..."
+  },
+  "tip_clip_img": {
+    "message": "剪藏圖像中"
+  },
+  "tip_clip_ok": {
+    "message": "剪藏成功"
+  },
+  "tip_token_miss": {
+    "message": "剪藏前請先配置API令牌(API token)"
+  },
+  "tip_token_invalid": {
+    "message": "無效的API令牌(API token)"
+  },
+  "tip_save_path_miss": {
+    "message": "剪藏前請先選擇儲存路徑"
+  },
+  "tip_siyuan_kernel_unavailable": {
+    "message": "請啟動思源並確保網路連通後再試"
+  },
+  "tip_no_selection": {
+    "message": "未選中文本，請先選擇要複製的內容"
+  },
+  "tip_readability_failed": {
+    "message": "無法從目前頁面提取正文內容"
+  },
+  "template_config": {
+    "message": "剪藏模板配置"
+  },
+  "template_save": {
+    "message": "保存"
+  },
+  "template_cancel": {
+    "message": "取消"
+  },
+  "template_help": {
+    "message": "可用變數：<br>${title} - 頁面標題<br>${url} - 頁面URL<br>${siteName} - 網站名稱<br>${date} - 當前日期 (yyyy-MM-dd)<br>${time} - 當前時間 (HH:mm)<br>${tags} - 標籤<br>${excerpt} - 頁面摘要<br>${content} - 頁面內容"
+  },
+  "template_restore_default": {
+    "message": "恢復預設"
+  },
+  "database_label": {
+    "message": "添加到資料庫"
+  },
+  "database_template_label": {
+    "message": "資料庫項目範本"
+  },
+  "database_search_placeholder": {
+    "message": "輸入關鍵字搜尋資料庫"
+  },
+  "save_path_none": {
+    "message": "無"
+  },
+  "database_none": {
+    "message": "無"
+  }
+}

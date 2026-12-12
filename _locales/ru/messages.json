@@ -1,0 +1,164 @@
+{
+  "tip_clip_database_incomplete": {
+    "message": "Документ сохранён, но добавление в базу данных не подтверждено. Проверьте этот документ и при необходимости добавьте его вручную, чтобы избежать повторного сохранения"
+  },
+  "extension_name": {
+    "message": "SiYuan"
+  },
+  "extension_description": {
+    "message": "Сохраните веб-страницу в SiYuan одним щелчком мыши"
+  },
+  "copy_to_siyuan": {
+    "message": "Копировать в SiYuan"
+  },
+  "show_tip": {
+    "message": "Показать подсказку"
+  },
+  "siyuan_url": {
+    "message": "URL SiYuan"
+  },
+  "api_token": {
+    "message": "API токен"
+  },
+  "save_path": {
+    "message": "Путь сохранения"
+  },
+  "save_path_placeholder": {
+    "message": "Введите ключевое слово для поиска пути сохранения"
+  },
+  "use_template_path": {
+    "message": "Использовать шаблон пути"
+  },
+  "use_search_path": {
+    "message": "Использовать поиск пути"
+  },
+  "notebook_label": {
+    "message": "Блокнот"
+  },
+  "notebook_placeholder": {
+    "message": "Выберите блокнот"
+  },
+  "save_path_template": {
+    "message": "Шаблон пути"
+  },
+  "save_path_template_help": {
+    "message": "Пример: /Вырезки/{{now | date \"2006/01\"}}"
+  },
+  "save_path_preview": {
+    "message": "Предпросмотр места сохранения"
+  },
+  "save_path_preview_title": {
+    "message": "Заголовок статьи"
+  },
+  "tags": {
+    "message": "Теги"
+  },
+  "tags_placeholder": {
+    "message": "Сохраните веб-страницу в SiYuan одним щелчком мыши, поддерживается автоматическая загрузка изображений на локальный диск, а также преобразование формул и блоков кода с большинства сайтов."
+  },
+  "assets": {
+    "message": "Скачать ресурсы"
+  },
+  "exp": {
+    "message": "Показать экспериментальные функции"
+  },
+  "exp_tips": {
+    "message": "*: Экспериментальные функции могут быть нестабильными. Если возникли проблемы с клиппингом, попробуйте изменить настройки."
+  },
+  "exp_span": {
+    "message": "Обнаружить разрывы строк в span*"
+  },
+  "exp_bold": {
+    "message": "Обнаружить стиль полужирного текста*"
+  },
+  "exp_italic": {
+    "message": "Обнаружить стиль курсивом*"
+  },
+  "exp_underline": {
+    "message": "Обнаружить стиль подчеркнутого текста*"
+  },
+  "exp_remove_img_link": {
+    "message": "Удалить ссылку на изображение*"
+  },
+  "exp_list_doc_tree": {
+    "message": "После вырезки веб-страницы отобразить дерево документа*"
+  },
+  "exp_open_after_clip": {
+    "message": "После вырезки веб-страницы открыть документ*"
+  },
+  "exp_svg_to_img": {
+    "message": "Обнаружение SVG, встроенного в HTML*"
+  },
+  "language": {
+    "message": "Язык интерфейса"
+  },
+  "send": {
+    "message": "Отправить в SiYuan"
+  },
+  "command_copy_to_siyuan": {
+    "message": "Копировать выделенный текст в SiYuan"
+  },
+  "command_send_to_siyuan": {
+    "message": "Вырезать всю страницу в SiYuan"
+  },
+  "tip_first_time": {
+    "message": "После первого установления расширения SiYuan, пожалуйста, обновите страницу перед использованием"
+  },
+  "tip_clipping": {
+    "message": "Клиппинг, подождите..."
+  },
+  "tip_clip_img": {
+    "message": "Клиппинг изображений"
+  },
+  "tip_clip_ok": {
+    "message": "Клиппинг выполнен успешно"
+  },
+  "tip_token_miss": {
+    "message": "Пожалуйста, настройте API токен перед клиппингом"
+  },
+  "tip_token_invalid": {
+    "message": "Неверный API токен"
+  },
+  "tip_save_path_miss": {
+    "message": "Пожалуйста, выберите путь сохранения перед клиппингом"
+  },
+  "tip_siyuan_kernel_unavailable": {
+    "message": "Пожалуйста, запустите SiYuan и убедитесь в наличии сетевого соединения перед повторной попыткой"
+  },
+  "tip_no_selection": {
+    "message": "Текст не выбран, пожалуйста, выделите содержимое для копирования"
+  },
+  "tip_readability_failed": {
+    "message": "Не удалось извлечь содержимое статьи с этой страницы"
+  },
+  "template_config": {
+    "message": "Конфигурация шаблона"
+  },
+  "template_save": {
+    "message": "Сохранить"
+  },
+  "template_cancel": {
+    "message": "Отмена"
+  },
+  "template_help": {
+    "message": "Доступные переменные:<br>${title} - Заголовок страницы<br>${url} - URL страницы<br>${siteName} - Имя сайта<br>${date} - Текущая дата (yyyy-MM-dd)<br>${time} - Текущее время (HH:mm)<br>${tags} - Теги<br>${excerpt} - Извлечение страницы<br>${content} - Содержимое страницы"
+  },
+  "template_restore_default": {
+    "message": "Восстановить по умолчанию"
+  },
+  "database_label": {
+    "message": "Добавить в базу данных"
+  },
+  "database_template_label": {
+    "message": "Шаблон элемента базы данных"
+  },
+  "database_search_placeholder": {
+    "message": "Введите ключевое слово для поиска в базе данных"
+  },
+  "save_path_none": {
+    "message": "Нет"
+  },
+  "database_none": {
+    "message": "Нет"
+  }
+}

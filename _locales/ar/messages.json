@@ -1,0 +1,164 @@
+{
+  "tip_clip_database_incomplete": {
+    "message": "تم حفظ المستند، لكن تعذر تأكيد إضافته إلى قاعدة البيانات. تحقق من هذا المستند وأضفه يدويًا عند الحاجة لتجنب تكرار القصاصة"
+  },
+  "extension_name": {
+    "message": "سييوان (SiYuan)"
+  },
+  "extension_description": {
+    "message": "احفظ صفحة الويب في SiYuan بنقرة واحدة"
+  },
+  "copy_to_siyuan": {
+    "message": "نسخ إلى سييوان"
+  },
+  "show_tip": {
+    "message": "إظهار النصائح"
+  },
+  "siyuan_url": {
+    "message": "رابط سييوان"
+  },
+  "api_token": {
+    "message": "رمز API"
+  },
+  "save_path": {
+    "message": "مسار الحفظ"
+  },
+  "save_path_placeholder": {
+    "message": "أدخل كلمة مفتاحية للبحث عن مسار الحفظ"
+  },
+  "use_template_path": {
+    "message": "استخدام قالب المسار"
+  },
+  "use_search_path": {
+    "message": "استخدام بحث المسار"
+  },
+  "notebook_label": {
+    "message": "دفتر الملاحظات"
+  },
+  "notebook_placeholder": {
+    "message": "اختر دفتر ملاحظات"
+  },
+  "save_path_template": {
+    "message": "قالب المسار"
+  },
+  "save_path_template_help": {
+    "message": "مثال: /القصاصات/{{now | date \"2006/01\"}}"
+  },
+  "save_path_preview": {
+    "message": "معاينة موقع الحفظ"
+  },
+  "save_path_preview_title": {
+    "message": "عنوان المقالة"
+  },
+  "tags": {
+    "message": "العلامات"
+  },
+  "tags_placeholder": {
+    "message": "استخدم الفواصل لفصل العلامات"
+  },
+  "assets": {
+    "message": "تحميل الأصول"
+  },
+  "exp": {
+    "message": "عرض الميزات التجريبية"
+  },
+  "exp_tips": {
+    "message": "*: الميزات التجريبية قد تكون غير مستقرة. إذا كانت هناك مشكلة في القص، حاول التبديل بينها."
+  },
+  "exp_span": {
+    "message": "اكتشاف فواصل النص في span*"
+  },
+  "exp_bold": {
+    "message": "اكتشاف النصوص العريضة*"
+  },
+  "exp_italic": {
+    "message": "اكتشاف النصوص المائلة*"
+  },
+  "exp_underline": {
+    "message": "اكتشاف النصوص المسطرة*"
+  },
+  "exp_remove_img_link": {
+    "message": "إزالة رابط الصورة*"
+  },
+  "exp_list_doc_tree": {
+    "message": "بعد قص صفحة الويب، قم بإظهار شجرة المستند*"
+  },
+  "exp_open_after_clip": {
+    "message": "بعد قص صفحة الويب، افتح المستند*"
+  },
+  "exp_svg_to_img": {
+    "message": "الكشف عن SVG المضمن في HTML*"
+  },
+  "language": {
+    "message": "لغة الواجهة"
+  },
+  "send": {
+    "message": "إرسال إلى سييوان"
+  },
+  "command_copy_to_siyuan": {
+    "message": "نسخ النص المحدد إلى SiYuan"
+  },
+  "command_send_to_siyuan": {
+    "message": "قص الصفحة بأكملها إلى SiYuan"
+  },
+  "tip_first_time": {
+    "message": "بعد تثبيت الإضافة لأول مرة، يُرجى تحديث الصفحة قبل استخدامها"
+  },
+  "tip_clipping": {
+    "message": "جارٍ القص، يرجى الانتظار..."
+  },
+  "tip_clip_img": {
+    "message": "جارٍ قص الصورة"
+  },
+  "tip_clip_ok": {
+    "message": "تم القص بنجاح"
+  },
+  "tip_token_miss": {
+    "message": "يرجى تكوين رمز API قبل قص المحتوى"
+  },
+  "tip_token_invalid": {
+    "message": "رمز API غير صالح"
+  },
+  "tip_save_path_miss": {
+    "message": "يرجى اختيار مسار الحفظ قبل قص المحتوى"
+  },
+  "tip_siyuan_kernel_unavailable": {
+    "message": "يرجى تشغيل سييوان والتأكد من الاتصال بالشبكة قبل المحاولة مرة أخرى"
+  },
+  "tip_no_selection": {
+    "message": "لم يتم تحديد أي نص، يرجى تحديد المحتوى الذي تريد نسخه"
+  },
+  "tip_readability_failed": {
+    "message": "تعذر استخراج محتوى المقال من هذه الصفحة"
+  },
+  "template_config": {
+    "message": "إعداد قالب القص"
+  },
+  "template_save": {
+    "message": "حفظ"
+  },
+  "template_cancel": {
+    "message": "إلغاء"
+  },
+  "template_help": {
+    "message": "المتغيرات المتاحة:<br>${title} - عنوان الصفحة<br>${url} - رابط الصفحة<br>${siteName} - اسم الموقع<br>${date} - التاريخ الحالي (yyyy-MM-dd)<br>${time} - الوقت الحالي (HH:mm)<br>${tags} - العلامات<br>${excerpt} - مقتطف من الصفحة<br>${content} - محتوى الصفحة"
+  },
+  "template_restore_default": {
+    "message": "استعادة الافتراضي"
+  },
+  "database_label": {
+    "message": "إضافة إلى قاعدة البيانات"
+  },
+  "database_template_label": {
+    "message": "قالب عنصر قاعدة البيانات"
+  },
+  "database_search_placeholder": {
+    "message": "أدخل كلمة مفتاحية للبحث في قاعدة البيانات"
+  },
+  "save_path_none": {
+    "message": "بدون"
+  },
+  "database_none": {
+    "message": "بدون"
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "tip_clip_database_incomplete": {
+    "message": "Document saved, but adding it to the database could not be confirmed. Check this document and add it manually if needed to avoid clipping duplicates"
+  },
+  "extension_name": {
+    "message": "SiYuan"
+  },
+  "extension_description": {
+    "message": "Save the web page to SiYuan with one click"
+  },
+  "copy_to_siyuan": {
+    "message": "Copy to SiYuan"
+  },
+  "show_tip": {
+    "message": "Show Tip"
+  },
+  "siyuan_url": {
+    "message": "SiYuan URL"
+  },
+  "api_token": {
+    "message": "API token"
+  },
+  "save_path": {
+    "message": "Save path"
+  },
+  "save_path_placeholder": {
+    "message": "Enter a keyword to search for the save path"
+  },
+  "use_template_path": {
+    "message": "Use path template"
+  },
+  "use_search_path": {
+    "message": "Use path search"
+  },
+  "notebook_label": {
+    "message": "Notebook"
+  },
+  "notebook_placeholder": {
+    "message": "Select a notebook"
+  },
+  "save_path_template": {
+    "message": "Path template"
+  },
+  "save_path_template_help": {
+    "message": "Example: /Clippings/{{now | date \"2006/01\"}}"
+  },
+  "save_path_preview": {
+    "message": "Save location preview"
+  },
+  "save_path_preview_title": {
+    "message": "Article title"
+  },
+  "tags": {
+    "message": "Tags"
+  },
+  "tags_placeholder": {
+    "message": "Use commas to separate multiple tags"
+  },
+  "assets": {
+    "message": "Download assets"
+  },
+  "exp": {
+    "message": "Show experimental features"
+  },
+  "exp_tips": {
+    "message": "*: Experimental features may be unstable. If there is a problem with clipping, consider switching it."
+  },
+  "exp_span": {
+    "message": "Detect span text newlines*"
+  },
+  "exp_bold": {
+    "message": "Detect bold style*"
+  },
+  "exp_italic": {
+    "message": "Detect italic style*"
+  },
+  "exp_underline": {
+    "message": "Detect underline style*"
+  },
+  "exp_remove_img_link": {
+    "message": "Remove image link*"
+  },
+  "exp_list_doc_tree": {
+    "message": "After clipping a web page, display the document tree*"
+  },
+  "exp_open_after_clip": {
+    "message": "After clipping a web page, open document*"
+  },
+  "exp_svg_to_img": {
+    "message": "Detect SVG embedded in HTML*"
+  },
+  "language": {
+    "message": "Interface language"
+  },
+  "send": {
+    "message": "Send to SiYuan"
+  },
+  "command_copy_to_siyuan": {
+    "message": "Copy selected text to SiYuan"
+  },
+  "command_send_to_siyuan": {
+    "message": "Clip entire page to SiYuan"
+  },
+  "tip_first_time": {
+    "message": "After installing the SiYuan extension for the first time, please refresh the page before using it"
+  },
+  "tip_clipping": {
+    "message": "Clipping, please wait a moment..."
+  },
+  "tip_clip_img": {
+    "message": "Clipping images"
+  },
+  "tip_clip_ok": {
+    "message": "Clipping successfully"
+  },
+  "tip_token_miss": {
+    "message": "Please config API token before clipping content"
+  },
+  "tip_token_invalid": {
+    "message": "Invalid API token"
+  },
+  "tip_save_path_miss": {
+    "message": "Please select save path before clipping content"
+  },
+  "tip_siyuan_kernel_unavailable": {
+    "message": "Please start SiYuan and ensure network connectivity before trying again"
+  },
+  "tip_no_selection": {
+    "message": "No text selected, please select the content to copy"
+  },
+  "tip_readability_failed": {
+    "message": "Failed to extract article content from this page"
+  },
+  "template_config": {
+    "message": "Clipping template"
+  },
+  "template_save": {
+    "message": "Save"
+  },
+  "template_cancel": {
+    "message": "Cancel"
+  },
+  "template_help": {
+    "message": "Available variables:<br>${title} - Page title<br>${url} - Page URL<br>${siteName} - Site name<br>${date} - Current date (yyyy-MM-dd)<br>${time} - Current time (HH:mm)<br>${lastModified} - Last modified time (yyyy-MM-dd or yyyy-MM-dd HH:mm, empty if unavailable)<br>${lastModifiedDate} - Last modified date (yyyy-MM-dd)<br>${lastModifiedTime} - Last modified time (HH:mm)<br>${lastModifiedBy} - Last modified by<br>${created} - Created time (when shown on the page, yyyy-MM-dd or yyyy-MM-dd HH:mm)<br>${createdDate} - Created date (when shown on the page, yyyy-MM-dd)<br>${createdTime} - Created time (when shown on the page, HH:mm)<br>${createdBy} - Created by (when shown on the page)<br>${lastModifiedRaw} - Raw modified date text from the page<br>${createdRaw} - Raw created date text shown on the page<br>${tags} - Tags<br>${excerpt} - Page excerpt<br>${content} - Page content"
+  },
+  "template_restore_default": {
+    "message": "Restore default"
+  },
+  "database_label": {
+    "message": "Add to database"
+  },
+  "database_template_label": {
+    "message": "Database item template"
+  },
+  "database_search_placeholder": {
+    "message": "Enter a keyword to search the database"
+  },
+  "save_path_none": {
+    "message": "None"
+  },
+  "database_none": {
+    "message": "None"
+  },
+  "clip_status_checking": {
+    "message": "Checking clip history…"
+  },
+  "clip_status_clipped": {
+    "message": "This page was clipped on {time}"
+  },
+  "clip_status_clipped_no_time": {
+    "message": "This page has been clipped before"
+  },
+  "clip_status_cached": {
+    "message": "Local history says this page was clipped on {time}; SiYuan could not confirm it"
+  },
+  "clip_status_cached_no_time": {
+    "message": "Local history says this page was clipped before; SiYuan could not confirm it"
+  },
+  "clip_status_maybe_deleted": {
+    "message": "A local clip record exists, but the document was not found in SiYuan. It may have been deleted"
+  },
+  "clip_status_not_clipped": {
+    "message": "No clip record found"
+  },
+  "clip_status_unknown": {
+    "message": "Unable to check clip history"
+  },
+  "clip_status_open": {
+    "message": "Open document"
+  },
+  "settings_open": {
+    "message": "Extension settings"
+  },
+  "settings_title": {
+    "message": "Extension settings"
+  },
+  "settings_subtitle": {
+    "message": "Connection, clip template, and less frequent settings"
+  },
+  "settings_connection": {
+    "message": "SiYuan connection"
+  },
+  "settings_template": {
+    "message": "Clip template"
+  },
+  "settings_other": {
+    "message": "Other settings"
+  },
+  "settings_test_connection": {
+    "message": "Test connection"
+  },
+  "settings_connection_ok": {
+    "message": "Connected; {count} notebook(s)"
+  },
+  "settings_connection_fail": {
+    "message": "Connection failed"
+  },
+  "settings_connection_help": {
+    "message": "Changes are saved automatically"
+  },
+  "settings_saved": {
+    "message": "Saved"
+  },
+  "settings_open_records": {
+    "message": "Open clip records"
+  },
+  "show_token": {
+    "message": "Show"
+  },
+  "hide_token": {
+    "message": "Hide"
+  },
+  "clip_records_open": {
+    "message": "Clip records"
+  },
+  "record_clip_history": {
+    "message": "Keep local clip history"
+  },
+  "write_clip_attributes": {
+    "message": "Write source attributes to documents"
+  },
+  "clip_record_tips": {
+    "message": "The clip history and source attribute switches are at the top of the clip popup."
+  },
+  "clip_records_title": {
+    "message": "Clip records"
+  },
+  "clip_records_subtitle": {
+    "message": "Sync local history with SiYuan documents"
+  },
+  "clip_records_sync": {
+    "message": "Sync again"
+  },
+  "clip_records_clear_all": {
+    "message": "Clear local history"
+  },
+  "clip_records_clear_missing": {
+    "message": "Clear missing records"
+  },
+  "clip_records_search_placeholder": {
+    "message": "Search title, URL, or document ID"
+  },
+  "clip_records_filter_all": {
+    "message": "All"
+  },
+  "clip_records_filter_ok": {
+    "message": "OK"
+  },
+  "clip_records_filter_missing": {
+    "message": "Missing"
+  },
+  "clip_records_filter_unknown": {
+    "message": "Unknown"
+  },
+  "clip_records_status_ok": {
+    "message": "OK"
+  },
+  "clip_records_status_ok_no_attributes": {
+    "message": "Document exists, no source attributes"
+  },
+  "clip_records_status_missing": {
+    "message": "Not found in SiYuan"
+  },
+  "clip_records_status_kept": {
+    "message": "Kept"
+  },
+  "clip_records_status_unknown": {
+    "message": "Unknown"
+  },
+  "clip_records_status_closed": {
+    "message": "Notebook closed"
+  },
+  "clip_records_action_open": {
+    "message": "Open"
+  },
+  "clip_records_action_keep": {
+    "message": "Keep"
+  },
+  "clip_records_action_clear": {
+    "message": "Clear"
+  },
+  "clip_records_empty": {
+    "message": "No clip records"
+  },
+  "clip_records_no_match": {
+    "message": "No matching records"
+  },
+  "clip_records_counts": {
+    "message": "Total {total}: OK {ok}, missing {missing}, unknown {unknown}, kept {kept}"
+  },
+  "clip_records_prev": {
+    "message": "Previous"
+  },
+  "clip_records_next": {
+    "message": "Next"
+  },
+  "clip_records_page": {
+    "message": "Page {page} of {pages}"
+  },
+  "clip_records_confirm_clear_missing": {
+    "message": "Clear all local records that were not found in SiYuan?"
+  },
+  "clip_records_confirm_clear_all": {
+    "message": "Clear all local clip records? Documents in SiYuan will not be deleted."
+  },
+  "clip_records_offline": {
+    "message": "Cannot reach SiYuan; record status could not be synced."
+  },
+  "clip_records_closed_notice": {
+    "message": "{count} notebook(s) are closed; related records may be unconfirmed."
+  },
+  "clip_records_cleared": {
+    "message": "Cleared {count} record(s)"
+  },
+  "clip_records_kept": {
+    "message": "Record kept"
+  },
+  "clip_records_no_token": {
+    "message": "API token is not configured; SiYuan status cannot be synced."
+  }
+}

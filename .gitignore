@@ -1,0 +1,19 @@
+# IDE
+.idea/
+.history/
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.zip
+clip-output/
+
+# Local files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

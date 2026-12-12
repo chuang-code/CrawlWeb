@@ -1,0 +1,164 @@
+{
+  "tip_clip_database_incomplete": {
+    "message": "Dokument gespeichert, das Hinzufügen zur Datenbank konnte jedoch nicht bestätigt werden. Prüfen Sie dieses Dokument und fügen Sie es bei Bedarf manuell hinzu, um doppelte Ausschnitte zu vermeiden"
+  },
+  "extension_name": {
+    "message": "SiYuan"
+  },
+  "extension_description": {
+    "message": "Speichern Sie die Webseite mit einem Klick in SiYuan"
+  },
+  "copy_to_siyuan": {
+    "message": "Nach SiYuan kopieren"
+  },
+  "show_tip": {
+    "message": "Tipp anzeigen"
+  },
+  "siyuan_url": {
+    "message": "SiYuan URL"
+  },
+  "api_token": {
+    "message": "API-Token"
+  },
+  "save_path": {
+    "message": "Speicherort"
+  },
+  "save_path_placeholder": {
+    "message": "Geben Sie ein Stichwort ein, um den Speicherpfad zu suchen"
+  },
+  "use_template_path": {
+    "message": "Pfadvorlage verwenden"
+  },
+  "use_search_path": {
+    "message": "Pfadsuche verwenden"
+  },
+  "notebook_label": {
+    "message": "Notizbuch"
+  },
+  "notebook_placeholder": {
+    "message": "Notizbuch auswählen"
+  },
+  "save_path_template": {
+    "message": "Pfadvorlage"
+  },
+  "save_path_template_help": {
+    "message": "Beispiel: /Ausschnitte/{{now | date \"2006/01\"}}"
+  },
+  "save_path_preview": {
+    "message": "Vorschau des Speicherorts"
+  },
+  "save_path_preview_title": {
+    "message": "Artikeltitel"
+  },
+  "tags": {
+    "message": "Tags"
+  },
+  "tags_placeholder": {
+    "message": "Verwenden Sie Kommas, um mehrere Tags zu trennen"
+  },
+  "assets": {
+    "message": "Assets herunterladen"
+  },
+  "exp": {
+    "message": "Experimentelle Funktionen anzeigen"
+  },
+  "exp_tips": {
+    "message": "*: Experimentelle Funktionen können instabil sein. Wenn es ein Problem mit dem Clipping gibt, versuchen Sie, es zu wechseln."
+  },
+  "exp_span": {
+    "message": "Textumbruch in span erkennen*"
+  },
+  "exp_bold": {
+    "message": "Fettdruck-Stil erkennen*"
+  },
+  "exp_italic": {
+    "message": "Kursiv-Stil erkennen*"
+  },
+  "exp_underline": {
+    "message": "Unterstrichen-Stil erkennen*"
+  },
+  "exp_remove_img_link": {
+    "message": "Bildlink entfernen*"
+  },
+  "exp_list_doc_tree": {
+    "message": "Nach dem Clipping einer Webseite Dokumentenbaum anzeigen*"
+  },
+  "exp_open_after_clip": {
+    "message": "Nach dem Clipping einer Webseite Dokument öffnen*"
+  },
+  "exp_svg_to_img": {
+    "message": "SVG in HTML eingebettet erkennen*"
+  },
+  "language": {
+    "message": "Schnittstellensprache"
+  },
+  "send": {
+    "message": "Nach SiYuan senden"
+  },
+  "command_copy_to_siyuan": {
+    "message": "Ausgewählten Text nach SiYuan kopieren"
+  },
+  "command_send_to_siyuan": {
+    "message": "Ganze Seite nach SiYuan ausschneiden"
+  },
+  "tip_first_time": {
+    "message": "Bitte laden Sie die Seite nach der ersten Installation der SiYuan-Erweiterung neu, bevor Sie sie verwenden"
+  },
+  "tip_clipping": {
+    "message": "Clipping, bitte warten..."
+  },
+  "tip_clip_img": {
+    "message": "Bilder werden gerade gespeichert"
+  },
+  "tip_clip_ok": {
+    "message": "Clipping erfolgreich"
+  },
+  "tip_token_miss": {
+    "message": "Bitte konfigurieren Sie das API-Token, bevor Sie den Inhalt speichern"
+  },
+  "tip_token_invalid": {
+    "message": "Ungültiges API-Token"
+  },
+  "tip_save_path_miss": {
+    "message": "Bitte wählen Sie den Speicherort, bevor Sie den Inhalt speichern"
+  },
+  "tip_siyuan_kernel_unavailable": {
+    "message": "Bitte starten Sie SiYuan und stellen Sie sicher, dass die Netzwerkverbindung funktioniert, bevor Sie es erneut versuchen"
+  },
+  "tip_no_selection": {
+    "message": "Kein Text ausgewählt, bitte wählen Sie zuerst den zu kopierenden Inhalt aus"
+  },
+  "tip_readability_failed": {
+    "message": "Artikelinhalt konnte von dieser Seite nicht extrahiert werden"
+  },
+  "template_config": {
+    "message": "Clipping-Vorlagenkonfiguration"
+  },
+  "template_save": {
+    "message": "Speichern"
+  },
+  "template_cancel": {
+    "message": "Abbrechen"
+  },
+  "template_help": {
+    "message": "Verfügbare Variablen:<br>${title} - Seitentitel<br>${url} - Seiten-URL<br>${siteName} - Website-Name<br>${date} - Aktuelles Datum (yyyy-MM-dd)<br>${time} - Aktuelle Zeit (HH:mm)<br>${tags} - Tags<br>${excerpt} - Seitenauszug<br>${content} - Seiteninhalt"
+  },
+  "template_restore_default": {
+    "message": "Standard wiederherstellen"
+  },
+  "database_label": {
+    "message": "Zur Datenbank hinzufügen"
+  },
+  "database_template_label": {
+    "message": "Datenbank-Eintragsvorlage"
+  },
+  "database_search_placeholder": {
+    "message": "Geben Sie ein Stichwort ein, um in der Datenbank zu suchen"
+  },
+  "save_path_none": {
+    "message": "Keine"
+  },
+  "database_none": {
+    "message": "Keine"
+  }
+}

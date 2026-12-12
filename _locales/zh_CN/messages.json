@@ -1,0 +1,341 @@
+{
+  "tip_clip_database_incomplete": {
+    "message": "文档已保存，但无法确认是否已加入数据库。请检查此文档，必要时手动加入数据库，避免重复剪藏"
+  },
+  "extension_name": {
+    "message": "思源(SiYuan)"
+  },
+  "extension_description": {
+    "message": "将网页一键剪藏到思源笔记中"
+  },
+  "copy_to_siyuan": {
+    "message": "复制到思源(SiYuan)"
+  },
+  "show_tip": {
+    "message": "显示提示"
+  },
+  "siyuan_url": {
+    "message": "思源(SiYuan) URL"
+  },
+  "api_token": {
+    "message": "API令牌(API token)"
+  },
+  "save_path": {
+    "message": "保存路径"
+  },
+  "save_path_placeholder": {
+    "message": "输入关键字搜索保存路径"
+  },
+  "use_template_path": {
+    "message": "使用模板路径"
+  },
+  "use_search_path": {
+    "message": "使用搜索路径"
+  },
+  "notebook_label": {
+    "message": "笔记本"
+  },
+  "notebook_placeholder": {
+    "message": "请选择笔记本"
+  },
+  "save_path_template": {
+    "message": "模板路径"
+  },
+  "save_path_template_help": {
+    "message": "例如：/剪藏/{{now | date \"2006/01\"}}"
+  },
+  "save_path_preview": {
+    "message": "保存位置预览"
+  },
+  "save_path_preview_title": {
+    "message": "文章标题"
+  },
+  "tags": {
+    "message": "标签"
+  },
+  "tags_placeholder": {
+    "message": "使用逗号分隔多个标签"
+  },
+  "assets": {
+    "message": "下载资源"
+  },
+  "exp": {
+    "message": "显示实验性特性"
+  },
+  "exp_tips": {
+    "message": "*: 实验性特性可能不稳定。如果剪藏遇到了问题可以考虑切换对应的开关看看能否解决。"
+  },
+  "exp_span": {
+    "message": "识别span节点的换行样式*"
+  },
+  "exp_bold": {
+    "message": "识别粗体样式*"
+  },
+  "exp_italic": {
+    "message": "识别斜体样式*"
+  },
+  "exp_underline": {
+    "message": "识别下划线样式*"
+  },
+  "exp_remove_img_link": {
+    "message": "移除图片链接*"
+  },
+  "exp_list_doc_tree": {
+    "message": "网页剪藏后，显示文档树*"
+  },
+  "exp_open_after_clip": {
+    "message": "网页剪藏后，打开文档*"
+  },
+  "exp_svg_to_img": {
+    "message": "识别 HTML 中嵌入的 SVG*"
+  },
+  "language": {
+    "message": "界面语言"
+  },
+  "send": {
+    "message": "发送到思源(SiYuan)"
+  },
+  "command_copy_to_siyuan": {
+    "message": "复制选中文本到思源(SiYuan)"
+  },
+  "command_send_to_siyuan": {
+    "message": "剪藏整个页面到思源(SiYuan)"
+  },
+  "tip_first_time": {
+    "message": "首次安装思源扩展后，请刷新页面后再使用"
+  },
+  "tip_clipping": {
+    "message": "剪藏中, 请稍等..."
+  },
+  "tip_clip_img": {
+    "message": "剪藏图像中"
+  },
+  "tip_clip_ok": {
+    "message": "剪藏成功"
+  },
+  "tip_token_miss": {
+    "message": "剪藏前请先配置API令牌(API token)"
+  },
+  "tip_token_invalid": {
+    "message": "无效的API令牌(API token)"
+  },
+  "tip_save_path_miss": {
+    "message": "剪藏前请先选择保存路径"
+  },
+  "tip_siyuan_kernel_unavailable": {
+    "message": "请启动思源并确保网络连通后再试"
+  },
+  "tip_no_selection": {
+    "message": "未选中文本，请先选择要复制的内容"
+  },
+  "tip_readability_failed": {
+    "message": "无法从当前页面提取正文内容"
+  },
+  "template_config": {
+    "message": "剪藏模板配置"
+  },
+  "template_save": {
+    "message": "保存"
+  },
+  "template_cancel": {
+    "message": "取消"
+  },
+  "template_help": {
+    "message": "可用变量：<br>${title} - 页面标题<br>${url} - 页面URL<br>${siteName} - 网站名称<br>${date} - 当前日期 (yyyy-MM-dd)<br>${time} - 当前时间 (HH:mm)<br>${lastModified} - 最后修改时间（yyyy-MM-dd 或 yyyy-MM-dd HH:mm，无法识别时为空）<br>${lastModifiedDate} - 最后修改日期 (yyyy-MM-dd)<br>${lastModifiedTime} - 最后修改时间 (HH:mm)<br>${lastModifiedBy} - 最后修改人<br>${created} - 创建时间（页面直接提供时，yyyy-MM-dd 或 yyyy-MM-dd HH:mm）<br>${createdDate} - 创建日期（页面直接提供时，yyyy-MM-dd）<br>${createdTime} - 创建时间（页面直接提供时，HH:mm）<br>${createdBy} - 创建人（页面直接提供时）<br>${lastModifiedRaw} - 页面显示的原始修改日期<br>${createdRaw} - 页面直接显示的原始创建日期<br>${tags} - 标签<br>${excerpt} - 页面摘要<br>${content} - 页面内容"
+  },
+  "template_restore_default": {
+    "message": "恢复默认"
+  },
+  "database_label": {
+    "message": "添加到数据库"
+  },
+  "database_template_label": {
+    "message": "数据库条目模板"
+  },
+  "database_search_placeholder": {
+    "message": "输入关键字搜索数据库"
+  },
+  "save_path_none": {
+    "message": "无"
+  },
+  "database_none": {
+    "message": "无"
+  },
+  "clip_status_checking": {
+    "message": "正在检查抓取记录…"
+  },
+  "clip_status_clipped": {
+    "message": "此页面已于 {time} 抓取过"
+  },
+  "clip_status_clipped_no_time": {
+    "message": "此页面已抓取过"
+  },
+  "clip_status_cached": {
+    "message": "本地记录显示已于 {time} 抓取过，暂时无法从思源确认"
+  },
+  "clip_status_cached_no_time": {
+    "message": "本地记录显示此页面已抓取过，暂时无法从思源确认"
+  },
+  "clip_status_maybe_deleted": {
+    "message": "本地有抓取记录，但思源中未找到该文档，可能已删除"
+  },
+  "clip_status_not_clipped": {
+    "message": "未发现抓取记录"
+  },
+  "clip_status_unknown": {
+    "message": "无法检查抓取记录"
+  },
+  "clip_status_open": {
+    "message": "打开文档"
+  },
+  "settings_open": {
+    "message": "插件设置"
+  },
+  "settings_title": {
+    "message": "插件设置"
+  },
+  "settings_subtitle": {
+    "message": "连接、剪藏模板和其他低频设置"
+  },
+  "settings_connection": {
+    "message": "思源连接"
+  },
+  "settings_template": {
+    "message": "剪藏模板"
+  },
+  "settings_other": {
+    "message": "其他设置"
+  },
+  "settings_test_connection": {
+    "message": "测试连接"
+  },
+  "settings_connection_ok": {
+    "message": "连接成功，共 {count} 个笔记本"
+  },
+  "settings_connection_fail": {
+    "message": "连接失败"
+  },
+  "settings_connection_help": {
+    "message": "修改后自动保存"
+  },
+  "settings_saved": {
+    "message": "已保存"
+  },
+  "settings_open_records": {
+    "message": "打开抓取记录"
+  },
+  "show_token": {
+    "message": "显示"
+  },
+  "hide_token": {
+    "message": "隐藏"
+  },
+  "clip_records_open": {
+    "message": "抓取记录"
+  },
+  "record_clip_history": {
+    "message": "保留本地抓取记录"
+  },
+  "write_clip_attributes": {
+    "message": "写入文档来源属性"
+  },
+  "clip_record_tips": {
+    "message": "保留本地抓取记录和写入文档来源属性可在剪藏弹窗顶部调整。"
+  },
+  "clip_records_title": {
+    "message": "抓取记录"
+  },
+  "clip_records_subtitle": {
+    "message": "同步本地缓存与思源文档状态"
+  },
+  "clip_records_sync": {
+    "message": "重新同步"
+  },
+  "clip_records_clear_all": {
+    "message": "清空本地记录"
+  },
+  "clip_records_clear_missing": {
+    "message": "清除失效记录"
+  },
+  "clip_records_search_placeholder": {
+    "message": "搜索标题、URL 或文档 ID"
+  },
+  "clip_records_filter_all": {
+    "message": "全部"
+  },
+  "clip_records_filter_ok": {
+    "message": "正常"
+  },
+  "clip_records_filter_missing": {
+    "message": "失效"
+  },
+  "clip_records_filter_unknown": {
+    "message": "无法确认"
+  },
+  "clip_records_status_ok": {
+    "message": "正常"
+  },
+  "clip_records_status_ok_no_attributes": {
+    "message": "文档存在，无来源属性"
+  },
+  "clip_records_status_missing": {
+    "message": "思源未找到"
+  },
+  "clip_records_status_kept": {
+    "message": "已保留"
+  },
+  "clip_records_status_unknown": {
+    "message": "无法确认"
+  },
+  "clip_records_status_closed": {
+    "message": "笔记本已关闭"
+  },
+  "clip_records_action_open": {
+    "message": "打开"
+  },
+  "clip_records_action_keep": {
+    "message": "保留"
+  },
+  "clip_records_action_clear": {
+    "message": "清除"
+  },
+  "clip_records_empty": {
+    "message": "没有抓取记录"
+  },
+  "clip_records_no_match": {
+    "message": "没有匹配的记录"
+  },
+  "clip_records_counts": {
+    "message": "共 {total} 条：正常 {ok}，失效 {missing}，无法确认 {unknown}，已保留 {kept}"
+  },
+  "clip_records_prev": {
+    "message": "上一页"
+  },
+  "clip_records_next": {
+    "message": "下一页"
+  },
+  "clip_records_page": {
+    "message": "第 {page} / {pages} 页"
+  },
+  "clip_records_confirm_clear_missing": {
+    "message": "确定清除所有在思源中找不到的本地记录？"
+  },
+  "clip_records_confirm_clear_all": {
+    "message": "确定清空全部本地抓取记录？思源中的文档不会被删除。"
+  },
+  "clip_records_offline": {
+    "message": "无法连接思源，记录状态无法同步。"
+  },
+  "clip_records_closed_notice": {
+    "message": "有 {count} 个笔记本已关闭，相关记录可能无法确认。"
+  },
+  "clip_records_cleared": {
+    "message": "已清除 {count} 条记录"
+  },
+  "clip_records_kept": {
+    "message": "已保留记录"
+  },
+  "clip_records_no_token": {
+    "message": "未配置 API token，无法同步思源状态。"
+  }
+}
