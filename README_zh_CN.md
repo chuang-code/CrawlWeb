@@ -47,6 +47,15 @@
 
 使用 Node.js 18 或更高版本运行 `npm ci` 和 `npm test`。测试覆盖剪藏行为，并使用 jsdom 验证 DOM 回归用例，无需启动思源内核。
 
+构建 Chrome 运行版：
+
+```bash
+npm ci
+npm run build
+```
+
+生成 `dist/` 后，在 `chrome://extensions` 中选择“加载已解压的扩展程序”并选择 `dist/`。
+
 本地调试可用 `tools/clip-local.js` 对保存好的 HTML 运行同一套抽取流程，并调用思源内核转换为 Markdown：
 
 ```bash
